@@ -1,0 +1,17 @@
+.venv/
+.venv-tmp/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+pytest-cache-files-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+data/travel_memory.json
+data/sessions.db
+data/sessions.db-*
+tests/_tmp/
+# 沙箱留下的临时目录（权限受限，无法删除，不纳入版本控制）
+tmp*_/
+_tmp_pytest/

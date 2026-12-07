@@ -1,0 +1,15 @@
+# 主环境：conda env `miniagent`（Python 3.12，已装 RAG 依赖、pytest 和 pip install -e .）
+
+# 启动 CLI
+conda activate miniagent
+cd C:\Users\admin\Desktop\AI-Agent\MiniAgent
+python -X utf8 -m miniagent.cli
+
+# 单独试检索工具（不经过模型）
+python -X utf8 -m miniagent.knowledge.search
+
+# 跑测试
+python -m pytest
+
+# 检索评测
+python -X utf8 examples\evaluate_retrieval.py

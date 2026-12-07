@@ -1,0 +1,69 @@
+{
+  "description": "Week 6 答案层评测：工具选择、来源引用、事实正确、任务完成。facts 为若干组同义写法，任一组命中即可。",
+  "cases": [
+    {
+      "id": "K01",
+      "question": "颐和园旺季园区大门几点停止入园？",
+      "tool": "search_travel_knowledge",
+      "facts": [["19:00"]],
+      "exclude": [],
+      "expect_source": true
+    },
+    {
+      "id": "K02",
+      "question": "故宫从哪个门入院？",
+      "tool": "search_travel_knowledge",
+      "facts": [["午门"]],
+      "exclude": [],
+      "expect_source": true
+    },
+    {
+      "id": "K03",
+      "question": "天坛单独收费景点周几关闭？",
+      "tool": "search_travel_knowledge",
+      "facts": [["周一", "星期一"]],
+      "exclude": [],
+      "expect_source": true
+    },
+    {
+      "id": "K04",
+      "question": "八达岭长城需要提前预约吗？",
+      "tool": "search_travel_knowledge",
+      "facts": [["不需要", "无需", "不用"]],
+      "exclude": [],
+      "expect_source": true
+    },
+    {
+      "id": "K05",
+      "question": "中国国家博物馆几点停止入馆？",
+      "tool": "search_travel_knowledge",
+      "facts": [["16:00"]],
+      "exclude": [],
+      "expect_source": true
+    },
+    {
+      "id": "K06",
+      "question": "香山红叶最佳观赏时间是什么？",
+      "tool": "search_travel_knowledge",
+      "facts": [],
+      "exclude": ["http"],
+      "expect_source": false
+    },
+    {
+      "id": "K07",
+      "question": "颐和园淡季园区大门几点停止入园？",
+      "tool": "search_travel_knowledge",
+      "facts": [],
+      "exclude": ["http", "19:00"],
+      "expect_source": false
+    },
+    {
+      "id": "K08",
+      "question": "天坛有停车场吗？",
+      "tool": "search_travel_knowledge",
+      "facts": [],
+      "exclude": ["http"],
+      "expect_source": false
+    }
+  ]
+}

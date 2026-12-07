@@ -1,0 +1,30 @@
+# MiniAgent 依赖
+#
+# 设计原则：核心依赖尽量少。
+# Agent 循环、工具系统、调度全部自己实现，第三方只用于"不该自己造"的部分。
+
+# --- 核心（必需）---
+openai>=1.40.0          # 调 LLM（OpenAI 兼容接口，DeepSeek/通义等都走它）
+pydantic>=2.7.0         # 数据契约与校验
+python-dotenv>=1.0.0    # 读 .env
+
+# --- MCP 集成（Week 3）---
+# 注意：mcp 2.x 是当前稳定线，API 与 1.x 不兼容
+# （FastMCP→MCPServer、ClientSession→Client）。
+# 若要回退 v1，改成 "mcp>=1.28,<2" 并调整 tools/mcp.py。
+mcp>=2.0.0
+
+# --- CLI 美化（可选；未安装时自动降级为纯文本）---
+rich>=13.7.0
+
+# --- 旅行资料检索 RAG（Week 5，可选）---
+# 未安装时 Agent 主流程仍可运行，只是没有 search_travel_knowledge 工具。
+# 第一次运行会下载 Embedding 模型；离线环境需要预先准备好模型缓存。
+# sentence-transformers>=3.0.0
+# faiss-cpu>=1.8.0
+
+# --- 开发依赖 ---
+pytest>=8.0.0
+# pytest-asyncio 可选：本项目的 async 测试用 asyncio.run() 包装，
+# 所以不装也能跑全部测试。
+# pytest-asyncio>=0.23.0

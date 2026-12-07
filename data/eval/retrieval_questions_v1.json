@@ -1,0 +1,21 @@
+{
+  "description": "Week 6 检索评测集（第一批）。expected 为空表示资料未覆盖该问题，应拒答。",
+  "corpus": "data/travel_docs",
+  "questions": [
+    {"id": "Q01", "question": "故宫需要实名预约吗？参观要带什么证件？", "expected": ["BJ01-0001"]},
+    {"id": "Q02", "question": "故宫从哪个门进入？", "expected": ["BJ01-0002"]},
+    {"id": "Q03", "question": "参观完故宫可以从哪几个门离开？", "expected": ["BJ01-0002"]},
+    {"id": "Q04", "question": "故宫的开放入馆和闭馆时间在哪里说明？", "expected": ["BJ01-0003"]},
+    {"id": "Q05", "question": "故宫参观入口是午门吗？", "expected": ["BJ01-0002"]},
+    {"id": "Q06", "question": "颐和园旺季是几月到几月？", "expected": ["BJ02-0001"]},
+    {"id": "Q07", "question": "颐和园旺季园区大门几点停止入园？", "expected": ["BJ02-0001"]},
+    {"id": "Q08", "question": "颐和园旺季园区几点闭园？", "expected": ["BJ02-0001"]},
+    {"id": "Q09", "question": "颐和园旺季单独收费景点入口开放到几点？", "expected": ["BJ02-0002"]},
+    {"id": "Q10", "question": "颐和园旺季单独收费景点几点关闭？", "expected": ["BJ02-0002"]},
+    {"id": "Q11", "question": "颐和园淡季单独收费景点周几关闭？", "expected": ["BJ02-0003"]},
+    {"id": "Q12", "question": "颐和园淡季单独收费景点入口时间是什么？", "expected": ["BJ02-0003"]},
+    {"id": "Q13", "question": "香山红叶最佳观赏时间是什么？", "expected": []},
+    {"id": "Q14", "question": "从故宫开车到八达岭长城要多久？", "expected": []},
+    {"id": "Q15", "question": "颐和园淡季园区大门几点停止入园？", "expected": []}
+  ]
+}

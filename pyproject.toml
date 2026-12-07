@@ -1,0 +1,36 @@
+[project]
+name = "miniagent"
+version = "0.1.0"
+description = "从零实现的轻量级 AI Agent 框架（ReAct + 工具系统 + MCP + 多 Agent）"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.40.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.0",
+    "mcp>=2.0.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+# Week 5 旅行资料检索（RAG）所需，未安装时主流程仍可运行，只是没有检索工具。
+rag = [
+    "sentence-transformers>=3.0.0",
+    "faiss-cpu>=1.8.0",
+]
+
+[project.scripts]
+miniagent = "miniagent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["miniagent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+# 让 pytest 能把项目根目录加进 sys.path，这样 `import miniagent` 才能找到
+pythonpath = ["."]
